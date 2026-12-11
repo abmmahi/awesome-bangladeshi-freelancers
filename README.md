@@ -57,6 +57,7 @@ Rules, fees, and availability change often. **Verify before relying on anything 
 - [Wave](https://www.waveapps.com) - Free invoicing
 - [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing
 - [Bitwarden](https://bitwarden.com) - Password manager
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Free client invoice builder with PDF and editable Word downloads.
 
 ## Security
 
